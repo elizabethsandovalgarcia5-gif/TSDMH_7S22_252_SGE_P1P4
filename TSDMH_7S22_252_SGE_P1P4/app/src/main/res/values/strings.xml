@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">TSDMH_7S22_252_AEFC_P1P4</string>
+    <string name="pantalla_de_saludo">Pantalla de Saludo</string>
+    <string name="practica_saludo">Practica Saludo</string>
+    <string name="ingresa_tu_nombre">Ingresa tu nombre</string>
+    <string name="aqu_tu_nombre">Aquí tu nombre</string>
+    <string name="saludar">Saludar</string>
+</resources>
